@@ -1,303 +1,222 @@
-# FoodProt-Lite
+# 🌱 FoodProt-Lite
+### An Interactive Research Prototype for Plant Protein Functionality Analysis and Solubility Prediction
 
-## A Small Educational Prototype for Food Protein Functionality Data
+<p align="center">
+  <a href="https://foodprot-lite-a5gddtlqp7bbku8atrlg85.streamlit.app/">🌐 Live Demo</a> •
+  <a href="https://github.com/aqsaakanwal/FoodProt-Lite">💻 GitHub Repository</a>
+</p>
 
-🚀 **Live Demo:** [Launch FoodProt-Lite](https://foodprot-lite-yjd9qtvdaw5lryaukxkjz4.streamlit.app/)
+## 📌 Overview
 
-📂 **GitHub Repository:** [View Source Code](https://github.com/aqsaakanwal/FoodProt-Lite)
+**FoodProt-Lite** is an independent, research-oriented computational prototype designed to explore plant protein functionality through data analysis, visualization, and machine learning.
 
-> **Note:** FoodProt-Lite is an independent educational prototype using synthetic data. It is not the official FoodProt platform and is not affiliated with San Diego State University.
+Plant protein functionality is influenced by several factors, including protein source, pH, temperature, concentration, and processing conditions. Understanding these relationships is important for exploring the potential applications of plant proteins in food formulation and product development.
 
-FoodProt-Lite is an independent educational prototype inspired by the data-standardization and predictive-modeling challenges involved in food protein research.
+FoodProt-Lite brings together data exploration, data quality assessment, functional property visualization, and machine learning-based solubility prediction in an interactive web application.
 
-The project explores a simple question:
+The project connects **Food Science, Plant Protein Research, Data Analytics, and Machine Learning** to demonstrate how computational tools can support exploratory research in food science.
 
-> **How can fragmented food-protein functionality information be organized into a structured dataset and then used for exploratory analysis and basic machine learning?**
+> **Project scope:** This is an independent educational prototype using synthetic demonstration data. It is not an official FoodProt database, experimentally validated prediction system, or an affiliated institutional project.
 
-## Project Features
+---
 
-* Synthetic food-protein dataset with **250 records**
-* Data cleaning and standardization pipeline
-* Duplicate and missing-value handling
-* Data-quality assessment
-* Exploratory data analysis
-* Food protein functionality visualization
-* Random Forest regression model
-* Solubility prediction
-* Model evaluation using MAE, RMSE, and R²
-* Interactive Streamlit dashboard
+## 🎯 Project Objectives
 
-## Workflow
+- Explore relationships between plant protein characteristics and functional properties.
+- Organize and analyze structured plant protein data.
+- Examine the influence of pH, temperature, and protein concentration.
+- Develop an exploratory machine learning workflow for solubility prediction.
+- Visualize plant protein functionality through an interactive dashboard.
+- Demonstrate the application of Python and machine learning in food science research.
 
-```text
-Synthetic Food-Protein Data
-            ↓
-     Data Cleaning
-            ↓
-   Standardization
-            ↓
-    Data Quality Check
-            ↓
- Exploratory Data Analysis
-            ↓
-     Machine Learning
-            ↓
-  Solubility Prediction
-```
+---
 
-## Why I Built This Prototype
+## ✨ Key Features
 
-While learning about food protein functionality research, I became interested in the challenge of organizing information from different experiments and studies into a structured and comparable format.
+### 1. 📊 Interactive Research Dashboard
+- Overview of the dataset and application.
+- Summary statistics and key indicators.
+- Interactive data visualizations.
+- Exploration of plant protein characteristics.
 
-This small prototype was created to explore that idea from a computational perspective.
+### 2. 🧹 Data Quality Assessment
+- Dataset inspection and profiling.
+- Missing-value assessment.
+- Duplicate record checks.
+- Data consistency and quality exploration.
 
-The focus is not on recreating an existing research database, but on understanding how data organization, quality assessment, exploratory analysis, and machine learning can work together in food science research.
+### 3. 🔬 Plant Protein Data Explorer
+Explore protein-related variables, including:
 
-## Data
+- Protein source and category.
+- pH.
+- Temperature.
+- Protein concentration.
+- Processing and extraction methods.
+- Functional property measurements.
 
-The current dataset is **synthetic** and was created specifically for educational and demonstration purposes.
+### 4. 🤖 Machine Learning-Based Solubility Prediction
 
-The dataset contains information such as:
+FoodProt-Lite incorporates a **Random Forest Regression** workflow to explore relationships between input processing and formulation variables and plant protein solubility.
 
-* Protein source
-* Protein category
-* pH
-* Temperature
-* Protein concentration
-* Processing method
-* Extraction method
-* Measurement method
-* Solubility
-* Emulsification
-* Foaming
-* Gel strength
+Model inputs include:
+- Protein source/category.
+- pH.
+- Temperature.
+- Protein concentration.
+- Processing or extraction method.
 
-The synthetic dataset allows the complete workflow to be demonstrated without presenting simulated values as experimental scientific results.
+The model provides exploratory predictions based on the prototype's synthetic dataset.
 
-## Data Processing
+### 5. 📈 Model Evaluation
 
-The data-processing pipeline performs several basic steps:
+The prototype reports the following demonstration model metrics:
 
-1. Standardizes column names
-2. Removes duplicate records
-3. Checks basic numerical validity
-4. Identifies missing values
-5. Fills missing numerical values using median values
-6. Handles missing categorical values
-7. Generates a data-quality report
-8. Saves the standardized dataset for analysis
+| Evaluation Metric | Result |
+|---|---:|
+| Mean Absolute Error (MAE) | 3.2740 |
+| Root Mean Squared Error (RMSE) | 4.2058 |
+| R² Score | 0.5363 |
 
-## Machine Learning
+**Important:** These metrics are based on synthetic demonstration data. They should not be interpreted as experimentally validated performance or evidence of generalization to real plant protein systems.
 
-A **Random Forest Regression** model is used as a simple demonstration of predictive modeling.
+### 6. 📉 Functional Property Visualization
+Interactive visual exploration of relationships between protein characteristics, processing variables, and functional properties.
 
-### Target Variable
+---
 
-```text
-solubility_pct
-```
+## 🔄 Research Workflow
 
-### Input Features
+1. Prepare and organize the demonstration dataset.
+2. Inspect data structure and quality.
+3. Clean and standardize selected variables.
+4. Explore relationships among protein and processing characteristics.
+5. Prepare features for machine learning.
+6. Train a Random Forest Regression model.
+7. Evaluate the model using regression metrics.
+8. Integrate the analysis workflow into a Streamlit dashboard.
+9. Deploy the prototype as an interactive web application.
 
-* Protein source
-* Protein category
-* pH
-* Temperature
-* Protein concentration
-* Processing method
-* Extraction method
+---
 
-Categorical variables are encoded using a preprocessing pipeline, while numerical variables are passed directly to the model.
-
-The dataset is divided into training and testing subsets using an **80/20 split**.
-
-## Model Evaluation
-
-The model is evaluated using:
-
-* **Mean Absolute Error (MAE)**
-* **Root Mean Squared Error (RMSE)**
-* **R² score**
-
-Current evaluation results from the prototype:
-
-| Metric |  Value |
-| ------ | -----: |
-| MAE    | 3.2740 |
-| RMSE   | 4.2058 |
-| R²     | 0.5363 |
-
-These metrics are included to demonstrate how a basic predictive model can be evaluated rather than simply reporting a single accuracy value.
-
-Because the dataset is synthetic, these results should **not** be interpreted as experimentally validated scientific performance.
-
-## Streamlit Dashboard
-
-The project includes an interactive Streamlit application with several sections.
-
-### 1. Overview
-
-Provides a summary of the dataset and the complete computational workflow.
-
-### 2. Data Quality
-
-Shows:
-
-* Number of records
-* Missing values
-* Duplicate records
-* Data completeness
-* Data-quality report
-
-### 3. Explore Data
-
-Allows users to:
-
-* Filter protein sources
-* Explore relationships between variables
-* View functionality measurements
-* Compare average functionality across protein sources
-
-### 4. Prediction
-
-Allows users to enter food-protein processing conditions and generate a demonstration solubility prediction using the trained model.
-
-### 5. Model Evaluation
-
-Displays:
-
-* MAE
-* RMSE
-* R²
-* Training/testing split
-* Model limitations
-
-## Scientific Limitations
-
-This prototype has important limitations.
-
-The dataset is **synthetic**, so the model results should not be interpreted as experimentally validated scientific findings.
-
-Real food-protein research would require carefully collected experimental or literature-derived data, standardized measurement units, detailed experimental conditions, appropriate validation, and independent testing.
-
-The current prototype is therefore intended only as an **educational demonstration of a possible computational workflow**.
-
-## Future Extensions
-
-A future version could incorporate:
-
-* Literature-derived real food-protein data
-* Experimental methods and measurement units
-* Standardized terminology across studies
-* Additional protein functionality measurements
-* Protein sequence or structural features
-* Molecular or structural descriptors
-* More machine-learning models
-* Model uncertainty and interpretability
-* Independent validation using experimental datasets
-
-## Technologies
-
-* Python
-* Pandas
-* NumPy
-* Scikit-learn
-* Plotly
-* Streamlit
-* Joblib
-
-## Project Structure
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical computing |
+| Scikit-learn | Machine learning and model evaluation |
+| Random Forest Regression | Solubility prediction |
+| Plotly | Interactive visualizations |
+| Streamlit | Interactive web application |
+| Joblib | Model serialization and loading |
+
+---
+
+## 📁 Project Structure
 
 ```text
 FoodProt-Lite/
 │
 ├── app.py
-├── README.md
 ├── requirements.txt
-├── .gitignore
-│
-├── data/
-│   ├── raw/
-│   │   └── food_protein_raw.csv
-│   └── processed/
-│       └── food_protein_standardized.csv
+├── README.md
 │
 ├── models/
 │   └── functionality_model.pkl
 │
-├── reports/
-│   ├── data_quality_report.csv
-│   └── model_metrics.csv
-│
-└── src/
-    ├── __init__.py
-    ├── generate_data.py
-    ├── clean_data.py
-    └── train_model.py
+└── venv/
 ```
 
-## Installation
+*The virtual environment (`venv/`) is used for local development and should not be committed to the repository.*
 
-Clone the repository and install the required Python packages:
+---
+
+## 🚀 Installation and Setup
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/aqsaakanwal/FoodProt-Lite.git
 cd FoodProt-Lite
-pip install -r requirements.txt
 ```
 
-## Running the Project
+### 2. Create a Virtual Environment
 
-First, generate the synthetic dataset:
+Python 3.12 is recommended for the development environment.
 
-```bash
-python src/generate_data.py
+**Windows PowerShell:**
+
+```powershell
+py -3.12 -m venv venv
 ```
 
-Then clean and standardize the dataset:
+### 3. Install Dependencies
 
-```bash
-python src/clean_data.py
+```powershell
+.\venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-Train the machine-learning model:
+### 4. Run the Application
 
-```bash
-python src/train_model.py
+```powershell
+.\venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-Finally, launch the Streamlit application:
+The application will be available locally at:
 
-```bash
-streamlit run app.py
+```text
+http://localhost:8501
 ```
 
-## Live Demo
+---
 
-Try the interactive application here:
+## 🧪 Research Scope and Limitations
 
-🚀 **[Launch FoodProt-Lite](https://foodprot-lite-yjd9qtvdaw5lryaukxkjz4.streamlit.app/)**
+FoodProt-Lite is an exploratory educational prototype. Its current scope has several limitations:
 
-## Disclaimer
+- The demonstration dataset contains 250 synthetic records.
+- Synthetic observations do not represent actual laboratory measurements.
+- Model performance has not been validated against independent experimental datasets.
+- The reported regression metrics are specific to the demonstration dataset.
+- Predictions should not be used as a substitute for laboratory testing or scientific validation.
 
-FoodProt-Lite is an **independent educational prototype** created to demonstrate a possible workflow for food-protein data organization, analysis, and machine learning.
+### Future Research Directions
 
-It uses synthetic data and should not be used to make experimental, clinical, food-safety, or industrial decisions.
+Potential future improvements include:
 
-It is **not the official FoodProt platform** and is **not affiliated with San Diego State University**.
+- Integration of experimentally measured plant protein datasets.
+- Expansion of protein sources and functional property measurements.
+- Evaluation using independent experimental datasets.
+- Comparison of alternative regression algorithms.
+- Improved model interpretability.
+- Investigation of processing–structure–function relationships.
+- Development of evidence-based predictive workflows.
 
-## Author
+---
 
-**Aqsa Kanwal**
+## 🌍 Live Application
 
-BS Food Science & Technology
+Explore the interactive prototype:
 
-### Interests
+**[Launch FoodProt-Lite](https://foodprot-lite-a5gddtlqp7bbku8atrlg85.streamlit.app/)**
 
-* Food Science
-* Food Quality
-* Functional Foods
-* Food Product Development
-* Alternative Proteins
-* AI/ML Applications in Food Science
-* Food Protein Functionality
+**[View Source Code on GitHub](https://github.com/aqsaakanwal/FoodProt-Lite)**
+
+---
+
+## 👩‍💻 Author
+
+**Aqsa Kanwal**  
+Food Science & Technology | Computational Food Science | Plant Protein Research | Machine Learning
+
+GitHub: [@aqsaakanwal](https://github.com/aqsaakanwal)
+
+---
+
+## 📜 Disclaimer
+
+FoodProt-Lite is an independent educational and research-oriented prototype developed for learning, computational exploration, and demonstration purposes.
+
+It is not affiliated with the official FoodProt project, and its synthetic dataset and model outputs should not be considered experimentally validated scientific findings.
